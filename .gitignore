@@ -1,0 +1,63 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+
+# Virtual environments
+venv/
+venv*/
+.venv/
+.venv*/
+
+# Environment variables
+*.env
+.env
+
+# Byte-compiled / optimized / DLL files
+*.pyc
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs
+*.log
+logs/
+
+# IDE / editor configs
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Mac / Windows system files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Pipenv / poetry
+Pipfile.lock
+poetry.lock
+
+# pytest
+.cache/
+
+# mypy
+.mypy_cache/
+
+# coverage
+htmlcov/
+.coverage
+.coverage.*
+
+# Ignore embedded git repos or tools directory (adjust if you actually want this as a submodule)
+langchain-tools/
+
+# Ignore PDFs by default (change if you want PDFs tracked or use Git LFS)
+*.pdf
